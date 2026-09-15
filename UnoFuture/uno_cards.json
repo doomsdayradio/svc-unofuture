@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "deck": {
+    "colors": ["blue", "red", "yellow", "green"],
+    "numbers": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "actions": ["skip", "draw2", "reverse"],
+    "wild_actions": ["wild", "wild4"]
+  },
+  "colors": {
+    "blue": {
+      "label": "Blau",
+      "meaning": "Ruhe, Intuition, Kommunikation und innere Stimme.",
+      "bias": 0.01,
+      "omen": "unter kaltem Funk und stillen Wasserlinien",
+      "shadow": "Zu viel Distanz kippt in Schweigen und Vermeidung.",
+      "lever": "Praezise Sprache und ruhiger Takt schaffen Orientierung."
+    },
+    "red": {
+      "label": "Rot",
+      "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet.",
+      "bias": 0.02,
+      "omen": "mit Hitze, Reibung und offener Narbe",
+      "shadow": "Impuls wird schnell zu Eskalation, wenn niemand bremst.",
+      "lever": "Klare Grenze und klare Ansage entladen den Druck."
+    },
+    "yellow": {
+      "label": "Gelb",
+      "meaning": "Freude, Intellekt, Chancen und Klarheit.",
+      "bias": 0.03,
+      "omen": "unter grellem Licht und scharfer Erkenntnis",
+      "shadow": "Klarheit kippt in Uebermut und blinde Selbstsicherheit.",
+      "lever": "Fokus halten und Chancen nacheinander nutzen."
+    },
+    "green": {
+      "label": "Gruen",
+      "meaning": "Wachstum, Heilung, Harmonie und Natur.",
+      "bias": 0.04,
+      "omen": "zwischen Moos, Reparatur und zaeher Heilung",
+      "shadow": "Heilung wird traege, wenn Konflikt nur zugedeckt wird.",
+      "lever": "Reparatur mit Konsequenz statt blossem Trost."
+    },
+    "wild": {
+      "label": "Joker",
+      "meaning": "Freier Wille, Entscheidungsmacht und rohe Moeglichkeit.",
+      "bias": 0.05,
+      "omen": "jenseits der festen Farbe und nah am Schicksalsbruch",
+      "shadow": "Freiheit ohne Haltung endet in Chaos und Reue.",
+      "lever": "Entscheidung zuerst, Tempo erst danach."
+    }
+  },
+  "numbers": {
+    "0": {
+      "label": "0",
+      "meaning": "Ursprung, Neubeginn und Leere.",
+      "past": "Ein leerer Ausgangspunkt oder radikaler Neubeginn praegt die heutige Lage.",
+      "present": "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.",
+      "future": "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+    },
+    "1": {
+      "label": "1",
+      "meaning": "Fokus, Individualitaet und Beginn.",
+      "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+      "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+      "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+    },
+    "2": {
+      "label": "2",
+      "meaning": "Dualitaet, Beziehung und Entscheidung.",
+      "past": "Eine fruehere Verbindung oder Weggabelung wirkt noch nach.",
+      "present": "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.",
+      "future": "Eine Partnerschaft oder klare Wahl entscheidet den weiteren Verlauf."
+    },
+    "3": {
+      "label": "3",
+      "meaning": "Kreativitaet, Ausdruck und Expansion.",
+      "past": "Eine Idee wuchs, weil sie ausgesprochen und mit anderen geteilt wurde.",
+      "present": "Improvisation und sichtbarer Ausdruck bringen Bewegung in die Lage.",
+      "future": "Das Vorhaben waechst, sobald mehrere Impulse zu einem Muster verbunden werden."
+    },
+    "4": {
+      "label": "4",
+      "meaning": "Stabilitaet, Struktur und Sicherheit.",
+      "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+      "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+      "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+    },
+    "5": {
+      "label": "5",
+      "meaning": "Wandel, Freiheit und Unsicherheit.",
+      "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+      "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+      "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+    },
+    "6": {
+      "label": "6",
+      "meaning": "Harmonie, Balance und Fuersorge.",
+      "past": "Fruehere Verantwortung und Fuersorge halten das Gefuege bis heute zusammen.",
+      "present": "Stelle Balance her, ohne fremde Last dauerhaft zu deiner eigenen zu machen.",
+      "future": "Ausgleich wird moeglich, wenn Geben und Nehmen neu verteilt werden."
+    },
+    "7": {
+      "label": "7",
+      "meaning": "Erkenntnis, Spiritualitaet und Reflexion.",
+      "past": "Eine stille Erkenntnis oder Warnung wurde frueher empfangen, aber nicht ganz beachtet.",
+      "present": "Ziehe dich kurz aus dem Laerm zurueck und pruefe das verborgene Muster.",
+      "future": "Neue Einsicht veraendert die Richtung staerker als aeusserer Druck."
+    },
+    "8": {
+      "label": "8",
+      "meaning": "Macht, Zyklen und Fuelle.",
+      "past": "Ein alter Machtkreislauf oder grosser Erfolg bestimmt noch die Spielregeln.",
+      "present": "Nutze vorhandene Kraft verantwortlich und unterbrich schaedliche Wiederholungen.",
+      "future": "Ein Zyklus erreicht hohe Intensitaet; kluger Umgang mit Einfluss entscheidet."
+    },
+    "9": {
+      "label": "9",
+      "meaning": "Vollendung, Weisheit und Abschluss.",
+      "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+      "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+      "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+    }
+  },
+  "actions": {
+    "skip": {
+      "label": "Aussetzen",
+      "glyph": "X",
+      "meaning": "Blockade, Stillstand und Verzoegerung.",
+      "rank": 5.2,
+      "past": "Eine fruehere Unterbrechung wirkt als unerledigtes Muster weiter.",
+      "present": "Stoppe bewusst; die Pause schuetzt vor einem falschen naechsten Zug.",
+      "future": "Eine Verzoegerung kommt und verlangt einen belastbaren Ausweichplan."
+    },
+    "draw2": {
+      "label": "Zieh 2",
+      "glyph": "+2",
+      "meaning": "Externe Last und auferlegte Belastung.",
+      "rank": 5.6,
+      "past": "Zusaetzliche Pflichten aus der Vergangenheit liegen noch auf dem Tisch.",
+      "present": "Eine fremde Last kommt hinzu; verteile sie, statt sie schweigend zu tragen.",
+      "future": "Rechne mit Mehrarbeit oder Folgen einer fremden Entscheidung und plane Reserve ein."
+    },
+    "reverse": {
+      "label": "Richtungswechsel",
+      "glyph": "REV",
+      "meaning": "Perspektivwechsel und unerwartete Wendung.",
+      "rank": 7.4,
+      "past": "Eine fruehere Kehrtwende erklaert, warum der heutige Weg nicht geradlinig ist.",
+      "present": "Wechsle Blickrichtung oder Rolle, bevor du mit mehr Kraft weitergehst.",
+      "future": "Der Verlauf dreht sich; Flexibilitaet entscheidet, ob daraus Chance oder Rueckschlag wird."
+    },
+    "wild": {
+      "label": "Joker",
+      "glyph": "WILD",
+      "meaning": "Freier Wille, offene Richtung und Potenzial.",
+      "rank": 8.6,
+      "past": "Eine freie Entscheidung hat den bisherigen Farbkanal durchbrochen.",
+      "present": "Du bestimmst die Farbe des naechsten Abschnitts; Unentschiedenheit ist selbst eine Wahl.",
+      "future": "Ein offenes Fenster entsteht, dessen Richtung noch nicht festgelegt ist."
+    },
+    "wild4": {
+      "label": "Joker +4",
+      "glyph": "+4",
+      "meaning": "Radikaler Umbruch, Machtkampf und Schicksalswende.",
+      "rank": 9.2,
+      "past": "Ein harter Eingriff oder Machtzug hat mehrere Folgen zugleich ausgeloest.",
+      "present": "Setze Macht nur mit klarer Grenze ein; der Preis des Sieges wird mitgezogen.",
+      "future": "Eine abrupte Wende bringt Chancen und vierfache Folgelast; bereite Reserven vor."
+    }
+  },
+  "slots": {
+    "past": {
+      "label": "Vergangenheit",
+      "intro": "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen."
+    },
+    "present": {
+      "label": "Gegenwart",
+      "intro": "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt."
+    },
+    "future": {
+      "label": "Zukunft",
+      "intro": "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert."
+    }
+  },
+  "interactions": {
+    "same_color": "Gleiche Farben verstaerken ihr gemeinsames Motiv und verlangen Konsequenz statt Themenwechsel.",
+    "same_symbol": "Gleiche Zahlen oder Aktionen bilden ein Echo: Das Grundthema wiederholt sich in einem neuen Zeitabschnitt.",
+    "all_numbers": "Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses.",
+    "action_majority": "Mehrere Aktionskarten kuendigen aeussere Ausloeser, Unterbrechungen oder schnelle Kurswechsel an.",
+    "ascending_numbers": "Steigende Zahlen zeigen Aufbau, Verdichtung und zunehmende Tragweite.",
+    "descending_numbers": "Fallende Zahlen zeigen Entlastung, Rueckbau oder die Rueckkehr zum Wesentlichen.",
+    "wild_present": "Ein Joker in der Gegenwart macht die aktuelle Entscheidung zum Drehpunkt der gesamten Legung.",
+    "wild_future": "Ein Joker in der Zukunft haelt den Ausgang offen und vergroessert den Einfluss des naechsten bewussten Zuges.",
+    "reverse_pair": "Richtungswechsel neben einer weiteren Aktionskarte kann deren Wirkung umkehren oder an den Absender zurueckgeben.",
+    "skip_draw2": "Aussetzen und Zieh 2 verbinden Verzoegerung mit Zusatzlast: Aufschub macht die Aufgabe groesser.",
+    "wild4_any": "Joker +4 uebertoent schwache Signale und markiert einen Umbruch mit mehreren Folgewirkungen."
+  }
+}

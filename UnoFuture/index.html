@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uno Future | Doomsday Radio</title>
+  <meta
+    name="description"
+    content="Lege drei gezogene UNO-Karten als Vergangenheit, Gegenwart und Zukunft. Jede Anordnung erzeugt bei Uno Future eine andere Lesung."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="screen-noise" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <section class="panel oracle-panel">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div class="hero-copy">
+            <p class="eyebrow">Doomsday Radio Ritualslot</p>
+            <h1>Uno Future</h1>
+            <p class="lead">
+              Zieh drei Karten und kopiere sie auf Vergangenheit, Gegenwart und Zukunft.              
+            </p>
+          </div>
+
+          <div class="topbar-actions">
+            <a class="nav-pill" href="../">Games</a>
+            <a class="bot-chip" href="../../story/lore/Radio/Bots/uno-orakel.html" aria-label="Bot-Info zu Uno Future">
+              <img class="bot-chip-image" src="../../story/lore/Radio/Bots/uno-orakel.jpg" alt="">
+              <span>Uno Future</span>
+            </a>
+            <button id="helpButton" class="ghost-button" type="button">Hilfe</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="game-board">
+        <section class="board-panel board-table-panel">
+          <div class="board-table" aria-label="Uno Future Board">
+            <div id="cardTray" class="card-tray" aria-label="Gezogene Karten"></div>
+
+            <div class="timeline-grid" aria-label="Zeitslots">
+              <section class="timeline-slot" data-slot="past">
+                <header>
+                  <h2>Vergangenheit</h2>
+                  <button class="slot-clear" data-clear-slot="past" type="button" aria-label="Vergangenheit leeren">×</button>
+                </header>
+                <div class="dropzone" id="slot-past" data-slot="past"></div>
+              </section>
+
+              <section class="timeline-slot" data-slot="present">
+                <header>
+                  <h2>Gegenwart</h2>
+                  <button class="slot-clear" data-clear-slot="present" type="button" aria-label="Gegenwart leeren">×</button>
+                </header>
+                <div class="dropzone" id="slot-present" data-slot="present"></div>
+              </section>
+
+              <section class="timeline-slot" data-slot="future">
+                <header>
+                  <h2>Zukunft</h2>
+                  <button class="slot-clear" data-clear-slot="future" type="button" aria-label="Zukunft leeren">×</button>
+                </header>
+                <div class="dropzone" id="slot-future" data-slot="future"></div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <p id="feedbackText" class="feedback" aria-live="polite">
+        Ordne die drei Karten Vergangenheit, Gegenwart und Zukunft zu. Sobald alle drei Kategorien belegt sind, startet die Analyse automatisch.
+      </p>
+
+      <section id="readingPanel" class="reading-panel is-hidden" aria-live="polite">
+        <div class="reading-head">
+          <div>
+            <p class="section-kicker">Ergebnis</p>
+          </div>
+          <button id="copyReadingButton" class="ghost-button is-hidden" type="button">Auswertung kopieren</button>
+        </div>
+        <div id="readingBody" class="reading-body"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="helpDialog" class="help-dialog" aria-labelledby="helpTitle">
+    <div class="help-sheet">
+      <div class="help-head">
+        <div>
+          <p class="section-kicker">Hilfe</p>
+          <h2 id="helpTitle">So funktioniert Uno Future</h2>
+        </div>
+        <button id="closeHelpButton" class="ghost-button" type="button">Schließen</button>
+      </div>
+
+      <div class="help-grid">
+        <article class="help-card">
+          <h3>Ablauf</h3>
+          <p>1. Ziehung ansehen.</p>
+          <p>2. Karten den Kategorien Vergangenheit, Gegenwart und Zukunft zuordnen.</p>
+          <p>3. Pro Tag gibt es genau eine Ziehung pro Nutzer.</p>
+          <p>4. Sobald alle drei Kategorien belegt sind, startet die Analyse automatisch.</p>
+        </article>
+
+        <article class="help-card">
+          <h3>Legungslogik</h3>
+          <p>Vergangenheit liest den Ursprung.</p>
+          <p>Gegenwart zeigt den aktuellen Druck.</p>
+          <p>Zukunft deutet die nächste Wendung.</p>
+          <p>Eine andere Reihenfolge ist kein Fehler, sondern eine andere Deutung.</p>
+        </article>
+
+        <article class="help-card">
+          <h3>Farbdeutung</h3>
+          <p><strong>Rot</strong>: Konflikt, Hitze, Impuls.</p>
+          <p><strong>Blau</strong>: Intuition, Stille, Funk.</p>
+          <p><strong>Grün</strong>: Heilung, Wachstum, Natur.</p>
+          <p><strong>Gelb</strong>: Klarheit, Chance, Fokus.</p>
+          <p><strong>Joker</strong>: Bruch, Wille, offene Richtung.</p>
+        </article>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./script.js"></script>
+  <script defer src="../../analytics-loader.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+erstelle pro tag eine uno-future lesung.
+
+das uno-future programm wird so zusammengeschnitten:
+intro.mp3
+anrufen-meldet-sich-und-will-eine-unofuture-lesung.mp3
+lustige-sehr-komische-antwort-die-ein-ja-ist.mp3
+uno-future-des-tages.mp3 + uno_bg.mp3 (als dezente hintergrundmusik)
+outro.mp3
+
+erstelle einen prompt der für doomsday radio gut passt und behalte das programmziel von uno future im sinn (ein wahrsagung im radio für eine person zur unterhaltung aller).
+
+überlege dir einen prompt für diese drei teile:
+
+anrufen-meldet-sich-und-will-eine-unofuture-lesung.mp3
+lustige-sehr-komische-antwort-die-ein-ja-ist.mp3
+uno-future-des-tages.mp3 -> nutze hier das ergebnis der zufälligen lesung und allgemeinen deutung nach dem pyhton skript
+
+lege den prompt im repo ab.
+
+bei svc-unofuture erstelle eine github action welche die uno-future ziehung vorließt:
+
+es gibt eine elevenlabs api key variable bei github secrets die lautet elevenlabs
+nutze zum testen diesen api-key: (sei sparspam)
+sk_91ef60dfc8134999aafeda7d7bdef8b0319e2e4d0153b488
+nutze den key um unofuture audio zu erzeuigen
+
+teste die erzeugung aller drei teile
+
+schneide die mp3 mit intro, outro und hintergrundmusik zusammen und lege es im repo zu test hören ab. (später soll es dann im content s3 bucket unter unofuture abgelegt werden.
+
+alle fertigen unofuture dateien heißen:
+unofuture-<datum>.mp3
+
+lösche die zwischenergebnisse sobald die fertige mp3 im s3 bucket gelandet ist.

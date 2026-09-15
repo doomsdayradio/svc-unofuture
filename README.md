@@ -1,17 +1,43 @@
 # svc-unofuture
 
-Erzeugt die sendefertige Audiofassung für **Uno Future**. Das Skript mischt
-Intro, Sprachinhalt, Hintergrundmusik und Outro zu einer MP3-Datei für das
-Doomsday-Radio-Programm.
+Erzeugt das tägliche **Uno-Future-Orakel** und die sendefertige Audiofassung
+für das Doomsday-Radio-Programm. Für jeden Tag werden drei Karten gezogen und
+zufällig den Positionen Vergangenheit, Gegenwart und Zukunft zugeordnet. Das
+Ergebnis wird als datierte JSON-Datei einschließlich Historie abgelegt.
+
+Anschließend kann `mix_audio.py` Intro, Sprachinhalt, Hintergrundmusik und
+Outro zu einer MP3-Datei mischen.
 
 ## Voraussetzungen
 
-- Python 3
+- Python 3.9 oder neuer
 - `ffmpeg` im `PATH`, inklusive MP3-Unterstützung über `libmp3lame`
+- keine externen Python-Pakete
 
 Die Installation lässt sich mit `ffmpeg -version` prüfen.
 
-## Eingaben
+## Tagesziehung erzeugen
+
+```bash
+python build_uno_future_of_the_day.py
+```
+
+Standardmäßig werden die Dateien unter `docs/games/UnoFuture/api/` erzeugt.
+Für reproduzierbare oder abweichende Läufe stehen Parameter bereit:
+
+```bash
+python build_uno_future_of_the_day.py \
+	--date 2026-09-15 \
+	--seed 2222 \
+	--output-dir build/uno-future
+```
+
+Ohne `--date` verwendet der Generator den aktuellen Tag in `Europe/Berlin`.
+`--timezone` kann diese Zeitzone ändern.
+
+## Audio produzieren
+
+### Eingaben
 
 `mix_audio.py` erwartet diese Dateien relativ zum Repository-Root:
 
@@ -26,7 +52,7 @@ Für eine neue Folge wird `content_example.mp3` durch die aktuelle Sprachspur
 ersetzt. Die übrigen Dateien können als wiederverwendbare Produktionselemente
 gepflegt werden.
 
-## Ausführen
+### Ausführen
 
 ```bash
 python mix_audio.py
@@ -40,10 +66,25 @@ unter der Sprachspur.
 Ein vorhandener Output desselben Tages wird von FFmpeg überschrieben. Die
 Quelldateien in `audio_input/` bleiben unverändert.
 
+## Tests
+
+```bash
+python -m unittest -v
+```
+
 ## Projektstruktur
 
 ```text
-audio_input/       Eingangs- und Produktionselemente
-mix_audio.py       FFmpeg-Orchestrierung
-*_uno_future.mp3   Erzeugte Tagesmischung
+build_uno_future_of_the_day.py       Direkter Einstiegspunkt des Generators
+test_build_uno_future_of_the_day.py  Tests der Generatorlogik
+audio_input/                        Eingangs- und Produktionselemente
+mix_audio.py                        FFmpeg-Orchestrierung
+*_uno_future.mp3                    Erzeugte Tagesmischung
 ```
+
+Das Repository wurde aus dem früheren Monorepo herausgelöst. Migrierte Spiel-
+und Ausgabedaten lagen dort unter `docs/games/UnoFuture/`, redaktionelle
+Produktionsartefakte unter `redaction/programm/UnoFuture/` und der migrierte
+Service-Stand unter `tools/uno_future_service/`. Änderungen an noch
+duplizierten Generatorständen sollten bewusst synchronisiert oder auf einen
+kanonischen Einstiegspunkt konsolidiert werden.

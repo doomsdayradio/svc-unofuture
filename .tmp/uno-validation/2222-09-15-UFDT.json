@@ -1,0 +1,180 @@
+{
+  "service": {
+    "name": "Uno Future Tagesdeutung",
+    "version": "1.0"
+  },
+  "date": "2026-09-15",
+  "date_2222": "2222-09-15",
+  "calendar_year": "2222",
+  "source_bot": "Uno Future",
+  "generator_version": "1.0",
+  "generated_at": "2026-09-15T21:59:45+02:00",
+  "drawn_cards": [
+    {
+      "id": "red-0",
+      "type": "number",
+      "color": "red",
+      "color_label": "Rot",
+      "label": "Rot 0",
+      "center_label": "Rot 0",
+      "glyph": "0",
+      "subtitle": "Ursprung, Neubeginn und Leere.",
+      "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Ursprung, Neubeginn und Leere.",
+      "position_meanings": {
+        "past": "Ein leerer Ausgangspunkt oder radikaler Neubeginn praegt die heutige Lage.",
+        "present": "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.",
+        "future": "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+      },
+      "temporal_rank": 0.02,
+      "value": 0
+    },
+    {
+      "id": "red-4",
+      "type": "number",
+      "color": "red",
+      "color_label": "Rot",
+      "label": "Rot 4",
+      "center_label": "Rot 4",
+      "glyph": "4",
+      "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+      "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit.",
+      "position_meanings": {
+        "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+        "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+        "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+      },
+      "temporal_rank": 4.02,
+      "value": 4
+    },
+    {
+      "id": "blue-4",
+      "type": "number",
+      "color": "blue",
+      "color_label": "Blau",
+      "label": "Blau 4",
+      "center_label": "Blau 4",
+      "glyph": "4",
+      "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+      "meaning": "Ruhe, Intuition, Kommunikation und innere Stimme. Stabilitaet, Struktur und Sicherheit.",
+      "position_meanings": {
+        "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+        "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+        "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+      },
+      "temporal_rank": 4.01,
+      "value": 4
+    }
+  ],
+  "assignments": {
+    "past": {
+      "slot_label": "Vergangenheit",
+      "card": {
+        "id": "blue-4",
+        "type": "number",
+        "color": "blue",
+        "color_label": "Blau",
+        "label": "Blau 4",
+        "center_label": "Blau 4",
+        "glyph": "4",
+        "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+        "meaning": "Ruhe, Intuition, Kommunikation und innere Stimme. Stabilitaet, Struktur und Sicherheit.",
+        "position_meanings": {
+          "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+          "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+          "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+        },
+        "temporal_rank": 4.01,
+        "value": 4
+      }
+    },
+    "present": {
+      "slot_label": "Gegenwart",
+      "card": {
+        "id": "red-4",
+        "type": "number",
+        "color": "red",
+        "color_label": "Rot",
+        "label": "Rot 4",
+        "center_label": "Rot 4",
+        "glyph": "4",
+        "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+        "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit.",
+        "position_meanings": {
+          "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+          "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+          "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+        },
+        "temporal_rank": 4.02,
+        "value": 4
+      }
+    },
+    "future": {
+      "slot_label": "Zukunft",
+      "card": {
+        "id": "red-0",
+        "type": "number",
+        "color": "red",
+        "color_label": "Rot",
+        "label": "Rot 0",
+        "center_label": "Rot 0",
+        "glyph": "0",
+        "subtitle": "Ursprung, Neubeginn und Leere.",
+        "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Ursprung, Neubeginn und Leere.",
+        "position_meanings": {
+          "past": "Ein leerer Ausgangspunkt oder radikaler Neubeginn praegt die heutige Lage.",
+          "present": "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.",
+          "future": "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+        },
+        "temporal_rank": 0.02,
+        "value": 0
+      }
+    }
+  },
+  "reading_sections": [
+    {
+      "slot": "past",
+      "title": "Vergangenheit - Blau 4",
+      "paragraphs": [
+        "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+        "Ruhe, Intuition, Kommunikation und innere Stimme. Stabilitaet, Struktur und Sicherheit. Das klingt unter kaltem Funk und stillen Wasserlinien.",
+        "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Zu viel Distanz kippt in Schweigen und Vermeidung. Gegenmittel: Praezise Sprache und ruhiger Takt schaffen Orientierung.",
+        "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits."
+      ]
+    },
+    {
+      "slot": "present",
+      "title": "Gegenwart - Rot 4",
+      "paragraphs": [
+        "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+        "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit. Das klingt mit Hitze, Reibung und offener Narbe.",
+        "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+        "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo."
+      ]
+    },
+    {
+      "slot": "future",
+      "title": "Zukunft - Rot 0",
+      "paragraphs": [
+        "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+        "Leidenschaft, Konflikt, Energie und Impulsivitaet. Ursprung, Neubeginn und Leere. Das klingt mit Hitze, Reibung und offener Narbe.",
+        "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+        "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+      ]
+    },
+    {
+      "slot": "summary",
+      "title": "Gesamtschau",
+      "paragraphs": [
+        "Die Linie zieht aus alten Resten Kraft. Blau / Rot / Rot zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine kontrollierbarere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.",
+        "Vergangenheit -> Gegenwart: Die Spannung bleibt in etwa auf gleichem Niveau.",
+        "Gegenwart -> Zukunft: Der Druck nimmt deutlich ab. Die Farbe Rot bleibt der leitende Kanal.",
+        "Dominanter Farbkanal: Rot liegt mehrfach auf der Zeitlinie und verstaerkt ein Hauptmotiv. Gleiche Farben verstaerken ihr gemeinsames Motiv und verlangen Konsequenz statt Themenwechsel. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Gleiche Zahlen oder Aktionen bilden ein Echo: Das Grundthema wiederholt sich in einem neuen Zeitabschnitt.",
+        "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+      ]
+    }
+  ],
+  "reading_text": "Vergangenheit - Blau 4\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nRuhe, Intuition, Kommunikation und innere Stimme. Stabilitaet, Struktur und Sicherheit. Das klingt unter kaltem Funk und stillen Wasserlinien.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Zu viel Distanz kippt in Schweigen und Vermeidung. Gegenmittel: Praezise Sprache und ruhiger Takt schaffen Orientierung.\nAlte Regeln und feste Fundamente tragen noch oder begrenzen bereits.\n\nGegenwart - Rot 4\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nOrdnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.\n\nZukunft - Rot 0\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Ursprung, Neubeginn und Leere. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nEin unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung.\n\nGesamtschau\nDie Linie zieht aus alten Resten Kraft. Blau / Rot / Rot zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine kontrollierbarere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.\nVergangenheit -> Gegenwart: Die Spannung bleibt in etwa auf gleichem Niveau.\nGegenwart -> Zukunft: Der Druck nimmt deutlich ab. Die Farbe Rot bleibt der leitende Kanal.\nDominanter Farbkanal: Rot liegt mehrfach auf der Zeitlinie und verstaerkt ein Hauptmotiv. Gleiche Farben verstaerken ihr gemeinsames Motiv und verlangen Konsequenz statt Themenwechsel. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Gleiche Zahlen oder Aktionen bilden ein Echo: Das Grundthema wiederholt sich in einem neuen Zeitabschnitt.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+}
