@@ -20,8 +20,7 @@ lege den prompt im repo ab.
 bei svc-unofuture erstelle eine github action welche die uno-future ziehung vorließt:
 
 es gibt eine elevenlabs api key variable bei github secrets die lautet elevenlabs
-nutze zum testen diesen api-key: (sei sparspam)
-sk_91ef60dfc8134999aafeda7d7bdef8b0319e2e4d0153b488
+nutze zum testen sparsam den API-Key aus dem GitHub Secret
 nutze den key um unofuture audio zu erzeuigen
 
 teste die erzeugung aller drei teile

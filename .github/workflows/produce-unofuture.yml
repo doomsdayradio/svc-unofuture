@@ -1,0 +1,66 @@
+name: Produce Uno Future
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Optional production date (YYYY-MM-DD)
+        required: false
+        type: string
+  schedule:
+    - cron: "15 4 * * *"
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.elevenlabs }}
+      CONTENT_S3_BUCKET: ${{ vars.CONTENT_S3_BUCKET }}
+      AWS_ROLE_ARN: ${{ secrets.AWS_ROLE_ARN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install --yes ffmpeg
+
+      - name: Test
+        run: python -m unittest -v
+
+      - name: Produce daily programme
+        shell: bash
+        run: |
+          args=()
+          if [[ -n "${{ inputs.date }}" ]]; then
+            args+=(--date "${{ inputs.date }}")
+          fi
+          python produce_uno_future.py "${args[@]}"
+
+      - name: Upload programme artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: unofuture
+          path: output/unofuture-*.mp3
+          if-no-files-found: error
+
+      - name: Configure AWS credentials
+        if: env.CONTENT_S3_BUCKET != '' && env.AWS_ROLE_ARN != ''
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'eu-central-1' }}
+
+      - name: Publish to content bucket and remove intermediates
+        if: env.CONTENT_S3_BUCKET != '' && env.AWS_ROLE_ARN != ''
+        shell: bash
+        run: |
+          programme="$(find output -maxdepth 1 -name 'unofuture-*.mp3' -print -quit)"
+          aws s3 cp "$programme" "s3://${CONTENT_S3_BUCKET}/unofuture/$(basename "$programme")"
+          rm -f build/unofuture/*.mp3
