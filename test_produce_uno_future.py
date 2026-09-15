@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import unittest
 from datetime import date, datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from build_uno_future_of_the_day import generate_daily_payload
-from produce_uno_future import SEGMENT_FILENAMES, build_spoken_segments
+from produce_uno_future import SEGMENT_FILENAMES, build_spoken_segments, load_moderation_input
 
 
 class UnoFutureProductionTests(unittest.TestCase):
@@ -34,6 +36,23 @@ class UnoFutureProductionTests(unittest.TestCase):
                 "uno-future-des-tages.mp3",
             },
         )
+
+    def test_load_moderation_input_maps_approved_fields_to_segments(self) -> None:
+        with TemporaryDirectory() as temporary_directory:
+            path = Path(temporary_directory) / "moderation.json"
+            path.write_text(
+                """{
+  "anrufen-meldet-sich-und-will-eine-unofuture-lesung": "Anruftext",
+  "lustige-sehr-komische-antwort-die-ein-ja-ist": "Ja-Text",
+  "uno-future-des-tages": "Lesungstext"
+}\n""",
+                encoding="utf-8",
+            )
+
+            self.assertEqual(
+                load_moderation_input(path),
+                {"caller": "Anruftext", "answer": "Ja-Text", "reading": "Lesungstext"},
+            )
 
 
 if __name__ == "__main__":

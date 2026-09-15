@@ -21,6 +21,11 @@ SEGMENT_FILENAMES = {
     "answer": "lustige-sehr-komische-antwort-die-ein-ja-ist.mp3",
     "reading": "uno-future-des-tages.mp3",
 }
+MODERATION_FIELDS = {
+    "caller": "anrufen-meldet-sich-und-will-eine-unofuture-lesung",
+    "answer": "lustige-sehr-komische-antwort-die-ein-ja-ist",
+    "reading": "uno-future-des-tages",
+}
 
 
 def build_spoken_segments(payload: dict[str, Any]) -> dict[str, str]:
@@ -52,6 +57,20 @@ def build_spoken_segments(payload: dict[str, Any]) -> dict[str, str]:
         "kein Ersatz für eigene Entscheidungen."
     )
     return {"caller": caller, "answer": answer, "reading": " ".join(reading_parts)}
+
+
+def load_moderation_input(path: Path) -> dict[str, str]:
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("Moderation input must be a JSON object")
+
+    segments: dict[str, str] = {}
+    for segment, field in MODERATION_FIELDS.items():
+        value = payload.get(field)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"Moderation input is missing non-empty field: {field}")
+        segments[segment] = value.strip()
+    return segments
 
 
 def synthesize_speech(text: str, output: Path, voice_id: str, api_key: str) -> Path:
@@ -89,6 +108,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--output-dir", type=Path, default=Path("output"))
     parser.add_argument("--caller-voice-id", default=DEFAULT_CALLER_VOICE_ID)
     parser.add_argument("--host-voice-id", default=DEFAULT_HOST_VOICE_ID)
+    parser.add_argument("--moderation-input", type=Path)
     parser.add_argument("--reuse-existing", action="store_true")
     return parser.parse_args()
 
@@ -100,7 +120,11 @@ def main() -> None:
     rng = random.Random(args.seed) if args.seed is not None else random.SystemRandom()
     payload = generate_daily_payload(day, datetime.now(timezone), rng)
     write_payload_and_history(payload, args.work_dir)
-    segments = build_spoken_segments(payload)
+    segments = (
+        load_moderation_input(args.moderation_input)
+        if args.moderation_input
+        else build_spoken_segments(payload)
+    )
 
     api_key = os.environ.get("ELEVENLABS_API_KEY")
     if not api_key:

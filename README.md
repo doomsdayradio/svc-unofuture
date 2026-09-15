@@ -71,6 +71,27 @@ Die Ausgabe heißt `output/unofuture-<YYYY-MM-DD>.mp3`, hat 44,1 kHz und
 eigentlichen Kartenlesung. Mit `--reuse-existing` lassen sich bereits erzeugte
 Segmente bei einem erneuten lokalen Mix ohne weitere TTS-Kosten verwenden.
 
+### Freigegebenen Moderationstext vertonen
+
+Die Beispielziehungen unter `output/examples/` besitzen jeweils ein
+`moderation-input-<datum>.json`. Diese Dateien sind die redaktionelle
+Freigabegrenze: Bei `--moderation-input` spricht ElevenLabs exakt diese drei
+Texte statt der eingebauten Standardfassung.
+
+```powershell
+$datum = "2026-09-16"
+python produce_uno_future.py `
+	--date $datum `
+	--seed 1609 `
+	--moderation-input "output/examples/moderation-input-$datum.json" `
+	--work-dir "build/unofuture/$datum" `
+	--output-dir "output/examples/audio"
+```
+
+Für jedes Datum muss ein eigenes `--work-dir` verwendet werden. Erst bei einem
+erneuten Lauf desselben Datums darf zusätzlich `--reuse-existing` gesetzt
+werden. Ein frischer Lauf erzeugt genau drei ElevenLabs-Anfragen.
+
 ## GitHub Action und S3
 
 Die Action `Produce Uno Future` läuft täglich sowie manuell. Das Repository-
