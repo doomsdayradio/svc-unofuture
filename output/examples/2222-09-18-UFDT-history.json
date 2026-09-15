@@ -1,0 +1,538 @@
+{
+  "service": {
+    "name": "Uno Future Tagesdeutung Verlauf",
+    "version": "1.0"
+  },
+  "calendar_year": 2222,
+  "updated_at": "2026-09-15T23:37:00+02:00",
+  "entries": [
+    {
+      "date": "2026-09-16",
+      "date_2222": "2222-09-16",
+      "calendar_year": "2222",
+      "source_bot": "Uno Future",
+      "generator_version": "1.0",
+      "generated_at": "2026-09-15T23:37:00+02:00",
+      "drawn_cards": [
+        {
+          "id": "yellow-1",
+          "type": "number",
+          "color": "yellow",
+          "color_label": "Gelb",
+          "label": "Gelb 1",
+          "center_label": "Gelb 1",
+          "glyph": "1",
+          "subtitle": "Fokus, Individualitaet und Beginn.",
+          "meaning": "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn.",
+          "position_meanings": {
+            "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+            "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+            "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+          },
+          "temporal_rank": 1.03,
+          "value": 1
+        },
+        {
+          "id": "green-5",
+          "type": "number",
+          "color": "green",
+          "color_label": "Gruen",
+          "label": "Gruen 5",
+          "center_label": "Gruen 5",
+          "glyph": "5",
+          "subtitle": "Wandel, Freiheit und Unsicherheit.",
+          "meaning": "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit.",
+          "position_meanings": {
+            "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+            "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+            "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+          },
+          "temporal_rank": 5.04,
+          "value": 5
+        },
+        {
+          "id": "red-2",
+          "type": "number",
+          "color": "red",
+          "color_label": "Rot",
+          "label": "Rot 2",
+          "center_label": "Rot 2",
+          "glyph": "2",
+          "subtitle": "Dualitaet, Beziehung und Entscheidung.",
+          "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung.",
+          "position_meanings": {
+            "past": "Eine fruehere Verbindung oder Weggabelung wirkt noch nach.",
+            "present": "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.",
+            "future": "Eine Partnerschaft oder klare Wahl entscheidet den weiteren Verlauf."
+          },
+          "temporal_rank": 2.02,
+          "value": 2
+        }
+      ],
+      "assignments": {
+        "past": {
+          "slot_label": "Vergangenheit",
+          "card": {
+            "id": "green-5",
+            "type": "number",
+            "color": "green",
+            "color_label": "Gruen",
+            "label": "Gruen 5",
+            "center_label": "Gruen 5",
+            "glyph": "5",
+            "subtitle": "Wandel, Freiheit und Unsicherheit.",
+            "meaning": "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit.",
+            "position_meanings": {
+              "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+              "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+              "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+            },
+            "temporal_rank": 5.04,
+            "value": 5
+          }
+        },
+        "present": {
+          "slot_label": "Gegenwart",
+          "card": {
+            "id": "red-2",
+            "type": "number",
+            "color": "red",
+            "color_label": "Rot",
+            "label": "Rot 2",
+            "center_label": "Rot 2",
+            "glyph": "2",
+            "subtitle": "Dualitaet, Beziehung und Entscheidung.",
+            "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung.",
+            "position_meanings": {
+              "past": "Eine fruehere Verbindung oder Weggabelung wirkt noch nach.",
+              "present": "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.",
+              "future": "Eine Partnerschaft oder klare Wahl entscheidet den weiteren Verlauf."
+            },
+            "temporal_rank": 2.02,
+            "value": 2
+          }
+        },
+        "future": {
+          "slot_label": "Zukunft",
+          "card": {
+            "id": "yellow-1",
+            "type": "number",
+            "color": "yellow",
+            "color_label": "Gelb",
+            "label": "Gelb 1",
+            "center_label": "Gelb 1",
+            "glyph": "1",
+            "subtitle": "Fokus, Individualitaet und Beginn.",
+            "meaning": "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn.",
+            "position_meanings": {
+              "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+              "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+              "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+            },
+            "temporal_rank": 1.03,
+            "value": 1
+          }
+        }
+      },
+      "reading_sections": [
+        {
+          "slot": "past",
+          "title": "Vergangenheit - Gruen 5",
+          "paragraphs": [
+            "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+            "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+            "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+            "Signalstufe: instabile Balance. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+            "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest."
+          ]
+        },
+        {
+          "slot": "present",
+          "title": "Gegenwart - Rot 2",
+          "paragraphs": [
+            "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+            "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung. Das klingt mit Hitze, Reibung und offener Narbe.",
+            "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+            "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+            "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft."
+          ]
+        },
+        {
+          "slot": "future",
+          "title": "Zukunft - Gelb 1",
+          "paragraphs": [
+            "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+            "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn. Das klingt unter grellem Licht und scharfer Erkenntnis.",
+            "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+            "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.",
+            "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+          ]
+        },
+        {
+          "slot": "summary",
+          "title": "Gesamtschau",
+          "paragraphs": [
+            "Die Linie zieht aus alten Resten Kraft. Gruen / Rot / Gelb zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.",
+            "Vergangenheit -> Gegenwart: Der Druck nimmt deutlich ab.",
+            "Gegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.",
+            "Farbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Fallende Zahlen zeigen Entlastung, Rueckbau oder die Rueckkehr zum Wesentlichen.",
+            "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+          ]
+        }
+      ],
+      "reading_text": "Vergangenheit - Gruen 5\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nWachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: instabile Balance. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nEin Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.\n\nGegenwart - Rot 2\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nZwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.\n\nZukunft - Gelb 1\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nFreude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn. Das klingt unter grellem Licht und scharfer Erkenntnis.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.\nEigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird.\n\nGesamtschau\nDie Linie zieht aus alten Resten Kraft. Gruen / Rot / Gelb zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.\nVergangenheit -> Gegenwart: Der Druck nimmt deutlich ab.\nGegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.\nFarbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Fallende Zahlen zeigen Entlastung, Rueckbau oder die Rueckkehr zum Wesentlichen.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+    },
+    {
+      "date": "2026-09-17",
+      "date_2222": "2222-09-17",
+      "calendar_year": "2222",
+      "source_bot": "Uno Future",
+      "generator_version": "1.0",
+      "generated_at": "2026-09-15T23:37:00+02:00",
+      "drawn_cards": [
+        {
+          "id": "green-0",
+          "type": "number",
+          "color": "green",
+          "color_label": "Gruen",
+          "label": "Gruen 0",
+          "center_label": "Gruen 0",
+          "glyph": "0",
+          "subtitle": "Ursprung, Neubeginn und Leere.",
+          "meaning": "Wachstum, Heilung, Harmonie und Natur. Ursprung, Neubeginn und Leere.",
+          "position_meanings": {
+            "past": "Ein leerer Ausgangspunkt oder radikaler Neubeginn praegt die heutige Lage.",
+            "present": "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.",
+            "future": "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+          },
+          "temporal_rank": 0.04,
+          "value": 0
+        },
+        {
+          "id": "blue-3",
+          "type": "number",
+          "color": "blue",
+          "color_label": "Blau",
+          "label": "Blau 3",
+          "center_label": "Blau 3",
+          "glyph": "3",
+          "subtitle": "Kreativitaet, Ausdruck und Expansion.",
+          "meaning": "Ruhe, Intuition, Kommunikation und innere Stimme. Kreativitaet, Ausdruck und Expansion.",
+          "position_meanings": {
+            "past": "Eine Idee wuchs, weil sie ausgesprochen und mit anderen geteilt wurde.",
+            "present": "Improvisation und sichtbarer Ausdruck bringen Bewegung in die Lage.",
+            "future": "Das Vorhaben waechst, sobald mehrere Impulse zu einem Muster verbunden werden."
+          },
+          "temporal_rank": 3.01,
+          "value": 3
+        },
+        {
+          "id": "yellow-draw2",
+          "type": "action",
+          "color": "yellow",
+          "color_label": "Gelb",
+          "label": "Gelb Zieh 2",
+          "center_label": "Zieh 2",
+          "glyph": "+2",
+          "subtitle": "Externe Last und auferlegte Belastung.",
+          "meaning": "Freude, Intellekt, Chancen und Klarheit. Externe Last und auferlegte Belastung.",
+          "position_meanings": {
+            "past": "Zusaetzliche Pflichten aus der Vergangenheit liegen noch auf dem Tisch.",
+            "present": "Eine fremde Last kommt hinzu; verteile sie, statt sie schweigend zu tragen.",
+            "future": "Rechne mit Mehrarbeit oder Folgen einer fremden Entscheidung und plane Reserve ein."
+          },
+          "temporal_rank": 5.63,
+          "action": "draw2"
+        }
+      ],
+      "assignments": {
+        "past": {
+          "slot_label": "Vergangenheit",
+          "card": {
+            "id": "yellow-draw2",
+            "type": "action",
+            "color": "yellow",
+            "color_label": "Gelb",
+            "label": "Gelb Zieh 2",
+            "center_label": "Zieh 2",
+            "glyph": "+2",
+            "subtitle": "Externe Last und auferlegte Belastung.",
+            "meaning": "Freude, Intellekt, Chancen und Klarheit. Externe Last und auferlegte Belastung.",
+            "position_meanings": {
+              "past": "Zusaetzliche Pflichten aus der Vergangenheit liegen noch auf dem Tisch.",
+              "present": "Eine fremde Last kommt hinzu; verteile sie, statt sie schweigend zu tragen.",
+              "future": "Rechne mit Mehrarbeit oder Folgen einer fremden Entscheidung und plane Reserve ein."
+            },
+            "temporal_rank": 5.63,
+            "action": "draw2"
+          }
+        },
+        "present": {
+          "slot_label": "Gegenwart",
+          "card": {
+            "id": "green-0",
+            "type": "number",
+            "color": "green",
+            "color_label": "Gruen",
+            "label": "Gruen 0",
+            "center_label": "Gruen 0",
+            "glyph": "0",
+            "subtitle": "Ursprung, Neubeginn und Leere.",
+            "meaning": "Wachstum, Heilung, Harmonie und Natur. Ursprung, Neubeginn und Leere.",
+            "position_meanings": {
+              "past": "Ein leerer Ausgangspunkt oder radikaler Neubeginn praegt die heutige Lage.",
+              "present": "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.",
+              "future": "Ein unbeschriebenes Feld entsteht; die erste Entscheidung bestimmt seine Richtung."
+            },
+            "temporal_rank": 0.04,
+            "value": 0
+          }
+        },
+        "future": {
+          "slot_label": "Zukunft",
+          "card": {
+            "id": "blue-3",
+            "type": "number",
+            "color": "blue",
+            "color_label": "Blau",
+            "label": "Blau 3",
+            "center_label": "Blau 3",
+            "glyph": "3",
+            "subtitle": "Kreativitaet, Ausdruck und Expansion.",
+            "meaning": "Ruhe, Intuition, Kommunikation und innere Stimme. Kreativitaet, Ausdruck und Expansion.",
+            "position_meanings": {
+              "past": "Eine Idee wuchs, weil sie ausgesprochen und mit anderen geteilt wurde.",
+              "present": "Improvisation und sichtbarer Ausdruck bringen Bewegung in die Lage.",
+              "future": "Das Vorhaben waechst, sobald mehrere Impulse zu einem Muster verbunden werden."
+            },
+            "temporal_rank": 3.01,
+            "value": 3
+          }
+        }
+      },
+      "reading_sections": [
+        {
+          "slot": "past",
+          "title": "Vergangenheit - Gelb Zieh 2",
+          "paragraphs": [
+            "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+            "Freude, Intellekt, Chancen und Klarheit. Externe Last und auferlegte Belastung. Das klingt unter grellem Licht und scharfer Erkenntnis.",
+            "Tiefenlesung: Zieh 2 zeigt Zusatzlast: etwas kommt von aussen oben drauf. Schatten: Fremde Last wird als eigene Schuld missverstanden. Hebel: Last aufteilen und klare Grenzen gegenueber Forderungen setzen.",
+            "Signalstufe: instabile Balance. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.",
+            "Zusaetzliche Pflichten aus der Vergangenheit liegen noch auf dem Tisch."
+          ]
+        },
+        {
+          "slot": "present",
+          "title": "Gegenwart - Gruen 0",
+          "paragraphs": [
+            "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+            "Wachstum, Heilung, Harmonie und Natur. Ursprung, Neubeginn und Leere. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+            "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+            "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+            "Im Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden."
+          ]
+        },
+        {
+          "slot": "future",
+          "title": "Zukunft - Blau 3",
+          "paragraphs": [
+            "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+            "Ruhe, Intuition, Kommunikation und innere Stimme. Kreativitaet, Ausdruck und Expansion. Das klingt unter kaltem Funk und stillen Wasserlinien.",
+            "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+            "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Zu viel Distanz kippt in Schweigen und Vermeidung. Gegenmittel: Praezise Sprache und ruhiger Takt schaffen Orientierung.",
+            "Das Vorhaben waechst, sobald mehrere Impulse zu einem Muster verbunden werden."
+          ]
+        },
+        {
+          "slot": "summary",
+          "title": "Gesamtschau",
+          "paragraphs": [
+            "Die Linie zieht aus alten Resten Kraft. Gelb / Gruen / Blau zeigen eher Nachwirkung als Schock. Der Verlauf zieht vorwaerts in eine schaerfere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.",
+            "Vergangenheit -> Gegenwart: Der Druck nimmt deutlich ab. Der Modus wechselt zwischen Struktur und Ereignis, daher braucht es Anpassung im Tempo.",
+            "Gegenwart -> Zukunft: Der Druck nimmt deutlich zu.",
+            "Farbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Gemischtes Feld: Struktur und Ausloeser greifen gleichzeitig ineinander. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel.",
+            "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+          ]
+        }
+      ],
+      "reading_text": "Vergangenheit - Gelb Zieh 2\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nFreude, Intellekt, Chancen und Klarheit. Externe Last und auferlegte Belastung. Das klingt unter grellem Licht und scharfer Erkenntnis.\nTiefenlesung: Zieh 2 zeigt Zusatzlast: etwas kommt von aussen oben drauf. Schatten: Fremde Last wird als eigene Schuld missverstanden. Hebel: Last aufteilen und klare Grenzen gegenueber Forderungen setzen.\nSignalstufe: instabile Balance. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.\nZusaetzliche Pflichten aus der Vergangenheit liegen noch auf dem Tisch.\n\nGegenwart - Gruen 0\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nWachstum, Heilung, Harmonie und Natur. Ursprung, Neubeginn und Leere. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nIm Jetzt darf etwas auf null gesetzt und ohne Altlast neu begonnen werden.\n\nZukunft - Blau 3\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nRuhe, Intuition, Kommunikation und innere Stimme. Kreativitaet, Ausdruck und Expansion. Das klingt unter kaltem Funk und stillen Wasserlinien.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Zu viel Distanz kippt in Schweigen und Vermeidung. Gegenmittel: Praezise Sprache und ruhiger Takt schaffen Orientierung.\nDas Vorhaben waechst, sobald mehrere Impulse zu einem Muster verbunden werden.\n\nGesamtschau\nDie Linie zieht aus alten Resten Kraft. Gelb / Gruen / Blau zeigen eher Nachwirkung als Schock. Der Verlauf zieht vorwaerts in eine schaerfere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.\nVergangenheit -> Gegenwart: Der Druck nimmt deutlich ab. Der Modus wechselt zwischen Struktur und Ereignis, daher braucht es Anpassung im Tempo.\nGegenwart -> Zukunft: Der Druck nimmt deutlich zu.\nFarbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Gemischtes Feld: Struktur und Ausloeser greifen gleichzeitig ineinander. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+    },
+    {
+      "date": "2026-09-18",
+      "date_2222": "2222-09-18",
+      "calendar_year": "2222",
+      "source_bot": "Uno Future",
+      "generator_version": "1.0",
+      "generated_at": "2026-09-15T23:37:00+02:00",
+      "drawn_cards": [
+        {
+          "id": "green-9",
+          "type": "number",
+          "color": "green",
+          "color_label": "Gruen",
+          "label": "Gruen 9",
+          "center_label": "Gruen 9",
+          "glyph": "9",
+          "subtitle": "Vollendung, Weisheit und Abschluss.",
+          "meaning": "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss.",
+          "position_meanings": {
+            "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+            "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+            "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+          },
+          "temporal_rank": 9.04,
+          "value": 9
+        },
+        {
+          "id": "red-5",
+          "type": "number",
+          "color": "red",
+          "color_label": "Rot",
+          "label": "Rot 5",
+          "center_label": "Rot 5",
+          "glyph": "5",
+          "subtitle": "Wandel, Freiheit und Unsicherheit.",
+          "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Wandel, Freiheit und Unsicherheit.",
+          "position_meanings": {
+            "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+            "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+            "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+          },
+          "temporal_rank": 5.02,
+          "value": 5
+        },
+        {
+          "id": "yellow-9",
+          "type": "number",
+          "color": "yellow",
+          "color_label": "Gelb",
+          "label": "Gelb 9",
+          "center_label": "Gelb 9",
+          "glyph": "9",
+          "subtitle": "Vollendung, Weisheit und Abschluss.",
+          "meaning": "Freude, Intellekt, Chancen und Klarheit. Vollendung, Weisheit und Abschluss.",
+          "position_meanings": {
+            "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+            "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+            "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+          },
+          "temporal_rank": 9.03,
+          "value": 9
+        }
+      ],
+      "assignments": {
+        "past": {
+          "slot_label": "Vergangenheit",
+          "card": {
+            "id": "red-5",
+            "type": "number",
+            "color": "red",
+            "color_label": "Rot",
+            "label": "Rot 5",
+            "center_label": "Rot 5",
+            "glyph": "5",
+            "subtitle": "Wandel, Freiheit und Unsicherheit.",
+            "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Wandel, Freiheit und Unsicherheit.",
+            "position_meanings": {
+              "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+              "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+              "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+            },
+            "temporal_rank": 5.02,
+            "value": 5
+          }
+        },
+        "present": {
+          "slot_label": "Gegenwart",
+          "card": {
+            "id": "green-9",
+            "type": "number",
+            "color": "green",
+            "color_label": "Gruen",
+            "label": "Gruen 9",
+            "center_label": "Gruen 9",
+            "glyph": "9",
+            "subtitle": "Vollendung, Weisheit und Abschluss.",
+            "meaning": "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss.",
+            "position_meanings": {
+              "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+              "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+              "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+            },
+            "temporal_rank": 9.04,
+            "value": 9
+          }
+        },
+        "future": {
+          "slot_label": "Zukunft",
+          "card": {
+            "id": "yellow-9",
+            "type": "number",
+            "color": "yellow",
+            "color_label": "Gelb",
+            "label": "Gelb 9",
+            "center_label": "Gelb 9",
+            "glyph": "9",
+            "subtitle": "Vollendung, Weisheit und Abschluss.",
+            "meaning": "Freude, Intellekt, Chancen und Klarheit. Vollendung, Weisheit und Abschluss.",
+            "position_meanings": {
+              "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+              "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+              "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+            },
+            "temporal_rank": 9.03,
+            "value": 9
+          }
+        }
+      },
+      "reading_sections": [
+        {
+          "slot": "past",
+          "title": "Vergangenheit - Rot 5",
+          "paragraphs": [
+            "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+            "Leidenschaft, Konflikt, Energie und Impulsivitaet. Wandel, Freiheit und Unsicherheit. Das klingt mit Hitze, Reibung und offener Narbe.",
+            "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+            "Signalstufe: instabile Balance. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+            "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest."
+          ]
+        },
+        {
+          "slot": "present",
+          "title": "Gegenwart - Gruen 9",
+          "paragraphs": [
+            "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+            "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+            "Tiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.",
+            "Signalstufe: kritischer Hochdruck. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+            "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde."
+          ]
+        },
+        {
+          "slot": "future",
+          "title": "Zukunft - Gelb 9",
+          "paragraphs": [
+            "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+            "Freude, Intellekt, Chancen und Klarheit. Vollendung, Weisheit und Abschluss. Das klingt unter grellem Licht und scharfer Erkenntnis.",
+            "Tiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.",
+            "Signalstufe: kritischer Hochdruck. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.",
+            "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+          ]
+        },
+        {
+          "slot": "summary",
+          "title": "Gesamtschau",
+          "paragraphs": [
+            "Die Zeitlinie steht unter hohem Druck. Rot / Gruen / Gelb wirken wie ein Signal fuer harte Entscheidungen. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau. Vergangenheit (instabile Balance), Gegenwart (kritischer Hochdruck) und Zukunft (kritischer Hochdruck) bilden eine Kette, die schnelle, klare Prioritaeten fordert.",
+            "Vergangenheit -> Gegenwart: Der Druck nimmt deutlich zu.",
+            "Gegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.",
+            "Farbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Gleiche Zahlen oder Aktionen bilden ein Echo: Das Grundthema wiederholt sich in einem neuen Zeitabschnitt.",
+            "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+          ]
+        }
+      ],
+      "reading_text": "Vergangenheit - Rot 5\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Wandel, Freiheit und Unsicherheit. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: instabile Balance. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nEin Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.\n\nGegenwart - Gruen 9\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nWachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.\nSignalstufe: kritischer Hochdruck. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nBringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.\n\nZukunft - Gelb 9\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nFreude, Intellekt, Chancen und Klarheit. Vollendung, Weisheit und Abschluss. Das klingt unter grellem Licht und scharfer Erkenntnis.\nTiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.\nSignalstufe: kritischer Hochdruck. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.\nEin Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst.\n\nGesamtschau\nDie Zeitlinie steht unter hohem Druck. Rot / Gruen / Gelb wirken wie ein Signal fuer harte Entscheidungen. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau. Vergangenheit (instabile Balance), Gegenwart (kritischer Hochdruck) und Zukunft (kritischer Hochdruck) bilden eine Kette, die schnelle, klare Prioritaeten fordert.\nVergangenheit -> Gegenwart: Der Druck nimmt deutlich zu.\nGegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.\nFarbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Gleiche Zahlen oder Aktionen bilden ein Echo: Das Grundthema wiederholt sich in einem neuen Zeitabschnitt.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+    }
+  ]
+}

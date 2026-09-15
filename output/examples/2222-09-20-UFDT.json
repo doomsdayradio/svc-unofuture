@@ -1,0 +1,180 @@
+{
+  "service": {
+    "name": "Uno Future Tagesdeutung",
+    "version": "1.0"
+  },
+  "date": "2026-09-20",
+  "date_2222": "2222-09-20",
+  "calendar_year": "2222",
+  "source_bot": "Uno Future",
+  "generator_version": "1.0",
+  "generated_at": "2026-09-15T23:37:01+02:00",
+  "drawn_cards": [
+    {
+      "id": "red-4",
+      "type": "number",
+      "color": "red",
+      "color_label": "Rot",
+      "label": "Rot 4",
+      "center_label": "Rot 4",
+      "glyph": "4",
+      "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+      "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit.",
+      "position_meanings": {
+        "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+        "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+        "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+      },
+      "temporal_rank": 4.02,
+      "value": 4
+    },
+    {
+      "id": "green-1",
+      "type": "number",
+      "color": "green",
+      "color_label": "Gruen",
+      "label": "Gruen 1",
+      "center_label": "Gruen 1",
+      "glyph": "1",
+      "subtitle": "Fokus, Individualitaet und Beginn.",
+      "meaning": "Wachstum, Heilung, Harmonie und Natur. Fokus, Individualitaet und Beginn.",
+      "position_meanings": {
+        "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+        "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+        "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+      },
+      "temporal_rank": 1.04,
+      "value": 1
+    },
+    {
+      "id": "green-9",
+      "type": "number",
+      "color": "green",
+      "color_label": "Gruen",
+      "label": "Gruen 9",
+      "center_label": "Gruen 9",
+      "glyph": "9",
+      "subtitle": "Vollendung, Weisheit und Abschluss.",
+      "meaning": "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss.",
+      "position_meanings": {
+        "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+        "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+        "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+      },
+      "temporal_rank": 9.04,
+      "value": 9
+    }
+  ],
+  "assignments": {
+    "past": {
+      "slot_label": "Vergangenheit",
+      "card": {
+        "id": "green-1",
+        "type": "number",
+        "color": "green",
+        "color_label": "Gruen",
+        "label": "Gruen 1",
+        "center_label": "Gruen 1",
+        "glyph": "1",
+        "subtitle": "Fokus, Individualitaet und Beginn.",
+        "meaning": "Wachstum, Heilung, Harmonie und Natur. Fokus, Individualitaet und Beginn.",
+        "position_meanings": {
+          "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+          "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+          "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+        },
+        "temporal_rank": 1.04,
+        "value": 1
+      }
+    },
+    "present": {
+      "slot_label": "Gegenwart",
+      "card": {
+        "id": "red-4",
+        "type": "number",
+        "color": "red",
+        "color_label": "Rot",
+        "label": "Rot 4",
+        "center_label": "Rot 4",
+        "glyph": "4",
+        "subtitle": "Stabilitaet, Struktur und Sicherheit.",
+        "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit.",
+        "position_meanings": {
+          "past": "Alte Regeln und feste Fundamente tragen noch oder begrenzen bereits.",
+          "present": "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.",
+          "future": "Ein belastbares Fundament entsteht, wenn Struktur nicht mit Starrheit verwechselt wird."
+        },
+        "temporal_rank": 4.02,
+        "value": 4
+      }
+    },
+    "future": {
+      "slot_label": "Zukunft",
+      "card": {
+        "id": "green-9",
+        "type": "number",
+        "color": "green",
+        "color_label": "Gruen",
+        "label": "Gruen 9",
+        "center_label": "Gruen 9",
+        "glyph": "9",
+        "subtitle": "Vollendung, Weisheit und Abschluss.",
+        "meaning": "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss.",
+        "position_meanings": {
+          "past": "Ein eigentlich abgeschlossener Abschnitt verlangt noch Anerkennung oder Abschied.",
+          "present": "Bringe die Sache sauber zu Ende und sichere, was daraus gelernt wurde.",
+          "future": "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+        },
+        "temporal_rank": 9.04,
+        "value": 9
+      }
+    }
+  },
+  "reading_sections": [
+    {
+      "slot": "past",
+      "title": "Vergangenheit - Gruen 1",
+      "paragraphs": [
+        "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+        "Wachstum, Heilung, Harmonie und Natur. Fokus, Individualitaet und Beginn. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+        "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+        "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang."
+      ]
+    },
+    {
+      "slot": "present",
+      "title": "Gegenwart - Rot 4",
+      "paragraphs": [
+        "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+        "Leidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit. Das klingt mit Hitze, Reibung und offener Narbe.",
+        "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+        "Ordnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo."
+      ]
+    },
+    {
+      "slot": "future",
+      "title": "Zukunft - Gruen 9",
+      "paragraphs": [
+        "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+        "Wachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+        "Tiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.",
+        "Signalstufe: kritischer Hochdruck. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+        "Ein Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst."
+      ]
+    },
+    {
+      "slot": "summary",
+      "title": "Gesamtschau",
+      "paragraphs": [
+        "Die Linie zieht aus alten Resten Kraft. Gruen / Rot / Gruen zeigen eher Nachwirkung als Schock. Der Verlauf zieht vorwaerts in eine schaerfere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.",
+        "Vergangenheit -> Gegenwart: Der Druck nimmt deutlich zu.",
+        "Gegenwart -> Zukunft: Der Druck nimmt deutlich zu.",
+        "Dominanter Farbkanal: Gruen liegt mehrfach auf der Zeitlinie und verstaerkt ein Hauptmotiv. Gleiche Farben verstaerken ihr gemeinsames Motiv und verlangen Konsequenz statt Themenwechsel. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Steigende Zahlen zeigen Aufbau, Verdichtung und zunehmende Tragweite.",
+        "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+      ]
+    }
+  ],
+  "reading_text": "Vergangenheit - Gruen 1\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nWachstum, Heilung, Harmonie und Natur. Fokus, Individualitaet und Beginn. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nEine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.\n\nGegenwart - Rot 4\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Stabilitaet, Struktur und Sicherheit. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nOrdnung, Grenzen und verlaessliche Routinen sind jetzt wichtiger als Tempo.\n\nZukunft - Gruen 9\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nWachstum, Heilung, Harmonie und Natur. Vollendung, Weisheit und Abschluss. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Spaetphase: Abschlusskraft, Bilanz und irreversible Wirkung. Schatten: Der Wunsch nach Endpunkt kann unnoetig harte Schnitte erzwingen. Hebel: Abschliessen, aber Restschaeden aktiv mitdenken.\nSignalstufe: kritischer Hochdruck. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nEin Abschluss schafft Raum, sofern du nicht am letzten Rest festhaeltst.\n\nGesamtschau\nDie Linie zieht aus alten Resten Kraft. Gruen / Rot / Gruen zeigen eher Nachwirkung als Schock. Der Verlauf zieht vorwaerts in eine schaerfere Phase, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.\nVergangenheit -> Gegenwart: Der Druck nimmt deutlich zu.\nGegenwart -> Zukunft: Der Druck nimmt deutlich zu.\nDominanter Farbkanal: Gruen liegt mehrfach auf der Zeitlinie und verstaerkt ein Hauptmotiv. Gleiche Farben verstaerken ihr gemeinsames Motiv und verlangen Konsequenz statt Themenwechsel. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Steigende Zahlen zeigen Aufbau, Verdichtung und zunehmende Tragweite.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+}

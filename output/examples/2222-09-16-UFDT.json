@@ -1,0 +1,180 @@
+{
+  "service": {
+    "name": "Uno Future Tagesdeutung",
+    "version": "1.0"
+  },
+  "date": "2026-09-16",
+  "date_2222": "2222-09-16",
+  "calendar_year": "2222",
+  "source_bot": "Uno Future",
+  "generator_version": "1.0",
+  "generated_at": "2026-09-15T23:37:00+02:00",
+  "drawn_cards": [
+    {
+      "id": "yellow-1",
+      "type": "number",
+      "color": "yellow",
+      "color_label": "Gelb",
+      "label": "Gelb 1",
+      "center_label": "Gelb 1",
+      "glyph": "1",
+      "subtitle": "Fokus, Individualitaet und Beginn.",
+      "meaning": "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn.",
+      "position_meanings": {
+        "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+        "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+        "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+      },
+      "temporal_rank": 1.03,
+      "value": 1
+    },
+    {
+      "id": "green-5",
+      "type": "number",
+      "color": "green",
+      "color_label": "Gruen",
+      "label": "Gruen 5",
+      "center_label": "Gruen 5",
+      "glyph": "5",
+      "subtitle": "Wandel, Freiheit und Unsicherheit.",
+      "meaning": "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit.",
+      "position_meanings": {
+        "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+        "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+        "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+      },
+      "temporal_rank": 5.04,
+      "value": 5
+    },
+    {
+      "id": "red-2",
+      "type": "number",
+      "color": "red",
+      "color_label": "Rot",
+      "label": "Rot 2",
+      "center_label": "Rot 2",
+      "glyph": "2",
+      "subtitle": "Dualitaet, Beziehung und Entscheidung.",
+      "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung.",
+      "position_meanings": {
+        "past": "Eine fruehere Verbindung oder Weggabelung wirkt noch nach.",
+        "present": "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.",
+        "future": "Eine Partnerschaft oder klare Wahl entscheidet den weiteren Verlauf."
+      },
+      "temporal_rank": 2.02,
+      "value": 2
+    }
+  ],
+  "assignments": {
+    "past": {
+      "slot_label": "Vergangenheit",
+      "card": {
+        "id": "green-5",
+        "type": "number",
+        "color": "green",
+        "color_label": "Gruen",
+        "label": "Gruen 5",
+        "center_label": "Gruen 5",
+        "glyph": "5",
+        "subtitle": "Wandel, Freiheit und Unsicherheit.",
+        "meaning": "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit.",
+        "position_meanings": {
+          "past": "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.",
+          "present": "Veraenderung ist unvermeidbar; bewege dich bewusst statt nur getrieben.",
+          "future": "Eine bewegliche Phase kommt, in der Anpassung mehr schuetzt als Kontrolle."
+        },
+        "temporal_rank": 5.04,
+        "value": 5
+      }
+    },
+    "present": {
+      "slot_label": "Gegenwart",
+      "card": {
+        "id": "red-2",
+        "type": "number",
+        "color": "red",
+        "color_label": "Rot",
+        "label": "Rot 2",
+        "center_label": "Rot 2",
+        "glyph": "2",
+        "subtitle": "Dualitaet, Beziehung und Entscheidung.",
+        "meaning": "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung.",
+        "position_meanings": {
+          "past": "Eine fruehere Verbindung oder Weggabelung wirkt noch nach.",
+          "present": "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.",
+          "future": "Eine Partnerschaft oder klare Wahl entscheidet den weiteren Verlauf."
+        },
+        "temporal_rank": 2.02,
+        "value": 2
+      }
+    },
+    "future": {
+      "slot_label": "Zukunft",
+      "card": {
+        "id": "yellow-1",
+        "type": "number",
+        "color": "yellow",
+        "color_label": "Gelb",
+        "label": "Gelb 1",
+        "center_label": "Gelb 1",
+        "glyph": "1",
+        "subtitle": "Fokus, Individualitaet und Beginn.",
+        "meaning": "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn.",
+        "position_meanings": {
+          "past": "Eine einzelne Entscheidung oder Person setzte die Entwicklung in Gang.",
+          "present": "Buendele Aufmerksamkeit auf einen klaren ersten Schritt.",
+          "future": "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+        },
+        "temporal_rank": 1.03,
+        "value": 1
+      }
+    }
+  },
+  "reading_sections": [
+    {
+      "slot": "past",
+      "title": "Vergangenheit - Gruen 5",
+      "paragraphs": [
+        "Die erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.",
+        "Wachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit. Das klingt zwischen Moos, Reparatur und zaeher Heilung.",
+        "Tiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.",
+        "Signalstufe: instabile Balance. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.",
+        "Ein Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest."
+      ]
+    },
+    {
+      "slot": "present",
+      "title": "Gegenwart - Rot 2",
+      "paragraphs": [
+        "Die zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.",
+        "Leidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung. Das klingt mit Hitze, Reibung und offener Narbe.",
+        "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.",
+        "Zwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft."
+      ]
+    },
+    {
+      "slot": "future",
+      "title": "Zukunft - Gelb 1",
+      "paragraphs": [
+        "Die dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.",
+        "Freude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn. Das klingt unter grellem Licht und scharfer Erkenntnis.",
+        "Tiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.",
+        "Signalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.",
+        "Eigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird."
+      ]
+    },
+    {
+      "slot": "summary",
+      "title": "Gesamtschau",
+      "paragraphs": [
+        "Die Linie zieht aus alten Resten Kraft. Gruen / Rot / Gelb zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.",
+        "Vergangenheit -> Gegenwart: Der Druck nimmt deutlich ab.",
+        "Gegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.",
+        "Farbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Fallende Zahlen zeigen Entlastung, Rueckbau oder die Rueckkehr zum Wesentlichen.",
+        "Uno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+      ]
+    }
+  ],
+  "reading_text": "Vergangenheit - Gruen 5\nDie erste Spur liegt hinter euch, dort, wo alte Entscheidungen noch warm im Staub liegen.\nWachstum, Heilung, Harmonie und Natur. Wandel, Freiheit und Unsicherheit. Das klingt zwischen Moos, Reparatur und zaeher Heilung.\nTiefenlesung: Mittelfeld-Energie: Bewegung, Reibung und laufende Neuordnung. Schatten: Zu viele parallele Reize zerstreuen Kraft und Zeit. Hebel: Eine Prioritaet waehlen und den Rest nachziehen.\nSignalstufe: instabile Balance. Farbwarnung: Heilung wird traege, wenn Konflikt nur zugedeckt wird. Gegenmittel: Reparatur mit Konsequenz statt blossem Trost.\nEin Bruch mit Gewohnheiten hat die heutige Unruhe ausgeloest.\n\nGegenwart - Rot 2\nDie zweite Karte brennt im Jetzt, mitten in der Lage, die gerade ueber euch zusammenklappt.\nLeidenschaft, Konflikt, Energie und Impulsivitaet. Dualitaet, Beziehung und Entscheidung. Das klingt mit Hitze, Reibung und offener Narbe.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Impuls wird schnell zu Eskalation, wenn niemand bremst. Gegenmittel: Klare Grenze und klare Ansage entladen den Druck.\nZwei Kraefte muessen ausgehandelt werden; weder Alleingang noch Stillstand hilft.\n\nZukunft - Gelb 1\nDie dritte Karte zieht nach vorne, dorthin, wo die naechste Bewegung schon im Rauschen lauert.\nFreude, Intellekt, Chancen und Klarheit. Fokus, Individualitaet und Beginn. Das klingt unter grellem Licht und scharfer Erkenntnis.\nTiefenlesung: Ein frueher Kern meldet sich: Ursprung, Bindung und alte Praegung. Schatten: Was klein begann, kann heute noch unbemerkt die Richtung diktieren. Hebel: Anfang sauber benennen, bevor neue Schritte geplant werden.\nSignalstufe: niedrige Hitze mit Nachhall. Farbwarnung: Klarheit kippt in Uebermut und blinde Selbstsicherheit. Gegenmittel: Fokus halten und Chancen nacheinander nutzen.\nEigeninitiative oeffnet einen neuen Weg, wenn der Fokus gehalten wird.\n\nGesamtschau\nDie Linie zieht aus alten Resten Kraft. Gruen / Rot / Gelb zeigen eher Nachwirkung als Schock. Der Verlauf zieht in eine Phase mit aehnlichem Druckniveau, deshalb zaehlt saubere Stabilisierung mehr als dramatische Wende.\nVergangenheit -> Gegenwart: Der Druck nimmt deutlich ab.\nGegenwart -> Zukunft: Die Spannung bleibt in etwa auf gleichem Niveau.\nFarbbild breit gestreut: Mehrere Motive konkurrieren gleichzeitig um Prioritaet. Drei Zahlenkarten zeigen eine Entwicklung in Etappen statt eines ploetzlichen Ereignisses. Grosse Spannweite zwischen den Slots: Reibung entsteht vor allem durch Tempo- und Intensitaetswechsel. Fallende Zahlen zeigen Entlastung, Rueckbau oder die Rueckkehr zum Wesentlichen.\nUno Future meldet damit keinen Trost, sondern eine Richtung. Der Rest liegt wie immer bei denen, die trotzdem weitermachen."
+}
