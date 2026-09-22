@@ -52,9 +52,14 @@ Die komplette Tagesproduktion benötigt nur die drei dauerhaften Audioelemente:
 
 | Datei | Verwendung |
 | --- | --- |
-| `audio_input/intro.mp3` | Auftakt der Sendung |
+| `audio_input/intro*.mp3` | Ein zufällig gewählter Auftakt der Sendung |
 | `audio_input/uno_bg.mp3` | Hintergrundbett unter dem Hauptinhalt |
-| `audio_input/outro.mp3` | Abschluss der Sendung |
+| `audio_input/outro*.mp3` | Ein zufällig gewählter Abschluss der Sendung |
+
+Die Produktion berücksichtigt automatisch jede MP3-Datei, deren Name mit
+`intro` beziehungsweise `outro` beginnt. Weitere Varianten können deshalb
+einfach in `audio_input/` abgelegt werden. Mit `--seed` bleibt die Auswahl für
+einen reproduzierbaren Lauf deterministisch.
 
 Der Aufruf erzeugt genau drei ElevenLabs-Sprachsegmente unter
 `build/unofuture/` und anschließend die fertige Datei:

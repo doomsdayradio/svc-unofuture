@@ -1,12 +1,20 @@
 from __future__ import annotations
 
+import json
 import unittest
 from datetime import date, datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import MagicMock, patch
 
 from build_uno_future_of_the_day import generate_daily_payload
-from produce_uno_future import SEGMENT_FILENAMES, build_spoken_segments, load_moderation_input
+from produce_uno_future import (
+    SEGMENT_FILENAMES,
+    build_spoken_segments,
+    load_moderation_input,
+    select_jingle,
+    synthesize_speech,
+)
 
 
 class UnoFutureProductionTests(unittest.TestCase):
@@ -53,6 +61,47 @@ class UnoFutureProductionTests(unittest.TestCase):
                 load_moderation_input(path),
                 {"caller": "Anruftext", "answer": "Ja-Text", "reading": "Lesungstext"},
             )
+
+    def test_select_jingle_uses_all_matching_mp3_files(self) -> None:
+        import random
+
+        with TemporaryDirectory() as temporary_directory:
+            audio_input_dir = Path(temporary_directory)
+            for filename in ("intro1.mp3", "intro2.mp3", "intro-special.mp3", "outro1.mp3"):
+                (audio_input_dir / filename).touch()
+
+            selections = {
+                select_jingle(audio_input_dir, "intro", random.Random(seed)).name
+                for seed in range(20)
+            }
+
+            self.assertEqual(selections, {"intro1.mp3", "intro2.mp3", "intro-special.mp3"})
+
+    def test_select_jingle_requires_a_matching_file(self) -> None:
+        import random
+
+        with TemporaryDirectory() as temporary_directory:
+            with self.assertRaisesRegex(FileNotFoundError, "No outro MP3 files"):
+                select_jingle(Path(temporary_directory), "outro", random.Random(1))
+
+    def test_synthesize_speech_sends_v3_request_and_preserves_audio_tags(self) -> None:
+        with TemporaryDirectory() as temporary_directory:
+            output = Path(temporary_directory) / "segment.mp3"
+            response = MagicMock()
+            response.read.return_value = b"audio"
+            urlopen_result = MagicMock()
+            urlopen_result.__enter__.return_value = response
+
+            with patch("produce_uno_future.urllib.request.urlopen", return_value=urlopen_result) as urlopen:
+                synthesize_speech("[inhales deeply] Die Karten liegen bereit.", output, "voice-id", "api-key")
+
+            request = urlopen.call_args.args[0]
+            request_body = json.loads(request.data.decode("utf-8"))
+            self.assertEqual(request_body["model_id"], "eleven_v3")
+            self.assertEqual(request_body["language_code"], "de")
+            self.assertEqual(request_body["text"], "[inhales deeply] Die Karten liegen bereit.")
+            self.assertEqual(request_body["voice_settings"], {"stability": 0.45, "similarity_boost": 0.72})
+            self.assertEqual(output.read_bytes(), b"audio")
 
 
 if __name__ == "__main__":

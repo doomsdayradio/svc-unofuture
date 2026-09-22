@@ -34,6 +34,15 @@ und Deutung. Beachte insbesondere `assignments`, `reading_sections` und
 - kurze bis mittellange, gut sprechbare Sätze mit natürlichem Rhythmus
 - ein konkreter Running Gag aus dem Anruf darf in der Lesung einmal
   wiederkehren, darf die Karten aber nicht überdecken
+- verwende in jedem der drei gesprochenen Texte ein bis drei passende
+  Eleven-v3-Audio-Tags in eckigen Klammern, zum Beispiel `[inhales deeply]`,
+  `[laughs]`, `[sighs]`, `[thoughtful]`, `[surprised]` oder `[mischievously]`
+- die Tags stehen unmittelbar vor oder nach dem Satzteil, dessen hörbare
+  Stimmreaktion sie steuern; schreibe die Tag-Namen auf Englisch, den
+  gesprochenen Text aber auf Deutsch
+- nutze nur hörbare Stimmreaktionen oder Sprechweisen. Keine Tags für Musik,
+  Geräusche, Bewegungen, Kamera, Szenenbild oder stille Gedanken. Setze Tags
+  sparsam und nur, wenn sie die konkrete Situation glaubwürdig machen
 - keine realen Personen, Marken oder aktuellen Nachrichten erfinden
 - keine Diagnosen, Drohungen oder Gewissheiten über die Zukunft
 - keine Handlungsanweisungen zu Gesundheit, Geld, Recht oder Sicherheit
@@ -61,16 +70,24 @@ freundliche Weise und leite ohne Begrüßungswiederholung direkt zu den Karten
 Schreibe 180 bis 260 Wörter als zusammenhängenden Radiotext.
 
 1. Sprich die anrufende Person beim Vornamen an.
-2. Nenne in dieser Reihenfolge Vergangenheit, Gegenwart und Zukunft sowie die
-   jeweils zugeordnete Karte.
-3. Erkläre pro Karte in alltagstauglicher Sprache, was sie an ihrer Position
-   bedeutet. Verbinde die Abschnitte, statt nur Daten aufzuzählen.
-4. Beschreibe anschließend den Verlauf über alle drei Karten. Nutze dafür die
-   berechneten Druckwechsel, Farbmuster, Wiederholungen und die Gesamtschau.
-5. Gib eine pointierte, offene Schlussdeutung. Stelle sie als Möglichkeit dar,
-   nicht als sichere Vorhersage.
-6. Schließe beiläufig mit dem Hinweis, dass Uno Future Unterhaltung und kein
-   Ersatz für eigene Entscheidungen ist.
+2. Ziehe die drei Karten hörbar nacheinander: Nenne jeweils zuerst die
+  Zeitposition und dann die gezogene Karte, in dieser Reihenfolge:
+  Vergangenheit, Gegenwart, Zukunft. Lies jede Karte so vor, als werde sie
+  gerade im Studio aufgedeckt.
+3. Reagiere nach dem Aufdecken aller Karten mit ein bis zwei kurzen,
+  natürlichen Sätzen auf das Gesamtbild. Die Moderation darf dabei
+  nachdenklich, überrascht, erfreut oder trocken irritiert wirken. Die
+  Reaktion muss zu den gezogenen Karten passen und darf keine Karte oder ihre
+  Bedeutung verfälschen.
+4. Beginne erst danach die Deutung und erkläre pro Karte in alltagstauglicher
+  Sprache, was sie an ihrer Position bedeutet. Verbinde die Abschnitte, statt
+  nur Daten aufzuzählen.
+5. Beschreibe anschließend den Verlauf über alle drei Karten. Nutze dafür die
+  berechneten Druckwechsel, Farbmuster, Wiederholungen und die Gesamtschau.
+6. Gib eine pointierte, offene Schlussdeutung. Stelle sie als Möglichkeit dar,
+  nicht als sichere Vorhersage.
+7. Schließe beiläufig mit dem Hinweis, dass Uno Future Unterhaltung und kein
+  Ersatz für eigene Entscheidungen ist.
 
 ## Ausgabeformat
 
@@ -85,14 +102,17 @@ drei Felder und keine weiteren:
 }
 ```
 
-Die drei Werte enthalten nur gesprochenen Text. Verwende darin keine
-Überschriften, Sprecherlabels, Regieanweisungen, Klammerhinweise, Soundeffekte,
-Markdown-Formatierung oder SSML. Maskiere Anführungszeichen so, dass das JSON
-valide bleibt.
+Die drei Werte enthalten nur gesprochenen Text sowie die erlaubten
+Eleven-v3-Audio-Tags. Verwende darin keine Überschriften, Sprecherlabels,
+Regieanweisungen, Soundeffekte, Markdown-Formatierung, SSML oder andere
+Klammerhinweise. Die Audio-Tags sind die einzige Ausnahme und müssen in
+eckigen Klammern stehen. Maskiere Anführungszeichen so, dass das JSON valide
+bleibt.
 
 Prüfe vor der Ausgabe still: genau drei Felder, alle drei Karten korrekt, alle
 drei Zeitpositionen korrekt, Antwort beginnt mit Ja, Lesung umfasst 180 bis
-260 Wörter. Gib danach nur das JSON aus.
+260 Wörter, jedes Feld enthält ein bis drei passende Eleven-v3-Audio-Tags. Gib
+danach nur das JSON aus.
 
 ## Uno-Future-Ergebnis
 

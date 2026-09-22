@@ -16,6 +16,7 @@ from mix_audio import make_uno_future
 
 DEFAULT_CALLER_VOICE_ID = "EXAVITQu4vr4xnSDxMaL"
 DEFAULT_HOST_VOICE_ID = "pNInz6obpgDQGcFmaJgB"
+ELEVEN_V3_MODEL_ID = "eleven_v3"
 SEGMENT_FILENAMES = {
     "caller": "anrufen-meldet-sich-und-will-eine-unofuture-lesung.mp3",
     "answer": "lustige-sehr-komische-antwort-die-ein-ja-ist.mp3",
@@ -26,6 +27,13 @@ MODERATION_FIELDS = {
     "answer": "lustige-sehr-komische-antwort-die-ein-ja-ist",
     "reading": "uno-future-des-tages",
 }
+
+
+def select_jingle(audio_input_dir: Path, kind: str, rng: random.Random) -> Path:
+    candidates = sorted(path for path in audio_input_dir.glob(f"{kind}*.mp3") if path.is_file())
+    if not candidates:
+        raise FileNotFoundError(f"No {kind} MP3 files found in {audio_input_dir}")
+    return rng.choice(candidates)
 
 
 def build_spoken_segments(payload: dict[str, Any]) -> dict[str, str]:
@@ -78,8 +86,9 @@ def synthesize_speech(text: str, output: Path, voice_id: str, api_key: str) -> P
     request_body = json.dumps(
         {
             "text": text,
-            "model_id": "eleven_multilingual_v2",
-            "voice_settings": {"stability": 0.48, "similarity_boost": 0.72, "style": 0.18},
+            "model_id": ELEVEN_V3_MODEL_ID,
+            "language_code": "de",
+            "voice_settings": {"stability": 0.45, "similarity_boost": 0.72},
         }
     ).encode("utf-8")
     request = urllib.request.Request(
@@ -106,6 +115,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--seed", type=int)
     parser.add_argument("--work-dir", type=Path, default=Path("build/unofuture"))
     parser.add_argument("--output-dir", type=Path, default=Path("output"))
+    parser.add_argument("--audio-input-dir", type=Path, default=Path("audio_input"))
     parser.add_argument("--caller-voice-id", default=DEFAULT_CALLER_VOICE_ID)
     parser.add_argument("--host-voice-id", default=DEFAULT_HOST_VOICE_ID)
     parser.add_argument("--moderation-input", type=Path)
@@ -141,11 +151,18 @@ def main() -> None:
         print(f"Created segment: {path}")
 
     output = args.output_dir / f"unofuture-{day.isoformat()}.mp3"
+    intro = select_jingle(args.audio_input_dir, "intro", rng)
+    outro = select_jingle(args.audio_input_dir, "outro", rng)
+    print(f"Selected intro: {intro}")
+    print(f"Selected outro: {outro}")
     make_uno_future(
         caller=audio_paths["caller"],
         answer=audio_paths["answer"],
         reading=audio_paths["reading"],
         output=output,
+        intro=intro,
+        background=args.audio_input_dir / "uno_bg.mp3",
+        outro=outro,
     )
     print(f"Created Uno Future broadcast: {output}")
 
