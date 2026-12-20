@@ -103,8 +103,8 @@ drei Zeitpositionen korrekt, Antwort beginnt mit Ja, Lesung umfasst 180 bis
     "version": "1.0"
   },
   "date": "2026-09-19",
-  "date_2222": "2222-09-19",
-  "calendar_year": "2222",
+  "date_2222": "2221-09-19",
+  "calendar_year": "2221",
   "source_bot": "Uno Future",
   "generator_version": "1.0",
   "generated_at": "2026-09-15T23:37:01+02:00",

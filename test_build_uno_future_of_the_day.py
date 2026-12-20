@@ -36,9 +36,11 @@ class UnoFutureDailyGeneratorTests(unittest.TestCase):
             self.assertEqual(set(card["position_meanings"]), {"past", "present", "future"})
             self.assertTrue(all(card["position_meanings"].values()))
 
-    def test_to_2222_date_offsets_year_by_196(self) -> None:
-        self.assertEqual(to_2222_date(date(2026, 4, 22)), "2222-04-22")
-        self.assertEqual(to_2222_date(date(2027, 1, 3)), "2223-01-03")
+    def test_broadcast_date_tracks_year_boundaries(self) -> None:
+        self.assertEqual(to_2222_date(date(2026, 12, 31)), "2221-12-31")
+        self.assertEqual(to_2222_date(date(2027, 1, 1)), "2222-01-01")
+        self.assertEqual(to_2222_date(date(2028, 1, 1)), "2223-01-01")
+        self.assertEqual(to_2222_date(date(2028, 2, 29)), "2223-02-28")
 
     def test_write_payload_and_history_creates_dated_files_and_accumulates_entries(self) -> None:
         tmp_dir = Path.cwd() / ".tmp" / "uno_future_service_test"
@@ -52,8 +54,8 @@ class UnoFutureDailyGeneratorTests(unittest.TestCase):
                 random_seeded(11),
             )
             first_daily_path, first_history_path = write_payload_and_history(first_payload, tmp_dir)
-            self.assertEqual(first_daily_path.name, "2222-04-21-UFDT.json")
-            self.assertEqual(first_history_path.name, "2222-04-21-UFDT-history.json")
+            self.assertEqual(first_daily_path.name, "2221-04-21-UFDT.json")
+            self.assertEqual(first_history_path.name, "2221-04-21-UFDT-history.json")
 
             second_payload = generate_daily_payload(
                 date(2026, 4, 22),
@@ -61,8 +63,8 @@ class UnoFutureDailyGeneratorTests(unittest.TestCase):
                 random_seeded(22),
             )
             second_daily_path, second_history_path = write_payload_and_history(second_payload, tmp_dir)
-            self.assertEqual(second_daily_path.name, "2222-04-22-UFDT.json")
-            self.assertEqual(second_history_path.name, "2222-04-22-UFDT-history.json")
+            self.assertEqual(second_daily_path.name, "2221-04-22-UFDT.json")
+            self.assertEqual(second_history_path.name, "2221-04-22-UFDT-history.json")
 
             history_doc = json.loads(second_history_path.read_text(encoding="utf-8"))
             self.assertIsInstance(history_doc.get("entries"), list)

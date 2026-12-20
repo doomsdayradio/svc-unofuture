@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
-APOCALYPSE_YEAR_OFFSET = 196
+APOCALYPSE_YEAR_OFFSET = 195
 SLOT_ORDER = ["past", "present", "future"]
 CARD_DATA_PATH = Path(__file__).resolve().parent / "UnoFuture" / "uno_cards.json"
 
