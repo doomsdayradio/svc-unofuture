@@ -12,7 +12,6 @@ on:
 
 permissions:
   contents: read
-  id-token: write
 
 jobs:
   notify-start:
@@ -44,8 +43,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ELEVENLABS_API_KEY: ${{ secrets.elevenlabs }}
-      CONTENT_S3_BUCKET: ${{ vars.CONTENT_S3_BUCKET }}
-      AWS_ROLE_ARN: ${{ secrets.AWS_ROLE_ARN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -75,19 +72,63 @@ jobs:
           path: output/unofuture-*.mp3
           if-no-files-found: error
 
-      - name: Configure AWS credentials
-        if: env.CONTENT_S3_BUCKET != '' && env.AWS_ROLE_ARN != ''
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ env.AWS_ROLE_ARN }}
-          aws-region: ${{ vars.AWS_REGION || 'eu-central-1' }}
-
-      - name: Publish to content bucket and remove intermediates
-        if: env.CONTENT_S3_BUCKET != '' && env.AWS_ROLE_ARN != ''
+      - name: Slot "unofuture" in die Content-Zone legen
         shell: bash
+        env:
+          CONTENT_S3_ENDPOINT_URL: ${{ secrets.CONTENT_S3_ENDPOINT_URL }}
+          CONTENT_S3_PW: ${{ secrets.CONTENT_S3_PW }}
+          CONTENT_S3_ZONE_NAME: ${{ secrets.CONTENT_S3_ZONE_NAME }}
         run: |
-          programme="$(find output -maxdepth 1 -name 'unofuture-*.mp3' -print -quit)"
-          aws s3 cp "$programme" "s3://${CONTENT_S3_BUCKET}/unofuture/$(basename "$programme")"
+          set -euo pipefail
+          : "${CONTENT_S3_ENDPOINT_URL:?CONTENT_S3_ENDPOINT_URL is required}"
+          : "${CONTENT_S3_PW:?CONTENT_S3_PW is required}"
+          : "${CONTENT_S3_ZONE_NAME:?CONTENT_S3_ZONE_NAME is required}"
+          endpoint="${CONTENT_S3_ENDPOINT_URL%/}"
+          if [[ ! "$endpoint" =~ ^https://([a-z]+)-s3\.storage\.bunnycdn\.com$ ]]; then
+            echo "CONTENT_S3_ENDPOINT_URL is not a supported Bunny S3 endpoint." >&2
+            exit 1
+          fi
+          region="${BASH_REMATCH[1]}"
+          export AWS_ACCESS_KEY_ID="$CONTENT_S3_ZONE_NAME"
+          export AWS_SECRET_ACCESS_KEY="$CONTENT_S3_PW"
+          export AWS_DEFAULT_REGION="$region"
+          export AWS_REGION="$region"
+          export AWS_EC2_METADATA_DISABLED=true
+
+          report="$(find output -maxdepth 1 -name 'unofuture-*.mp3' | sort | tail -n 1)"
+          name="$(basename "$report")"
+          if ! ffprobe -v error -show_entries format=duration -of csv=p=0 "$report" | grep -qE '^[0-9]'; then
+            echo "Keine lesbare MP3: $name" >&2
+            exit 1
+          fi
+
+          # Audio zuerst, M3U zuletzt (Commit-Marker), danach ältere Ausgaben entfernen.
+          aws s3 cp "$report" "s3://${CONTENT_S3_ZONE_NAME}/slots/${name}" \
+            --content-type audio/mpeg \
+            --endpoint-url "$endpoint" --no-progress --only-show-errors
+          remote_size="$(aws s3api head-object --bucket "$CONTENT_S3_ZONE_NAME" \
+            --key "slots/${name}" --endpoint-url "$endpoint" \
+            --query ContentLength --output text)"
+          if [[ "$remote_size" != "$(stat -c %s "$report")" ]]; then
+            echo "Größe stimmt nicht: slots/${name}" >&2
+            exit 1
+          fi
+          printf '%s\n' "$name" > unofuture.m3u
+          aws s3 cp unofuture.m3u "s3://${CONTENT_S3_ZONE_NAME}/slots/unofuture.m3u" \
+            --content-type application/x-mpegurl \
+            --endpoint-url "$endpoint" --no-progress --only-show-errors
+          aws s3api head-object --bucket "$CONTENT_S3_ZONE_NAME" --key slots/unofuture.m3u \
+            --endpoint-url "$endpoint" >/dev/null
+          echo "Slot unofuture: ${name}"
+          olds="$(aws s3 ls "s3://${CONTENT_S3_ZONE_NAME}/slots/" --endpoint-url "$endpoint" \
+            | awk '{print $NF}' | { grep -E '^unofuture-[0-9-]+\.mp3$' || true; } \
+            | { grep -vxF "$name" || true; })"
+          while IFS= read -r old; do
+            [ -n "$old" ] || continue
+            aws s3 rm "s3://${CONTENT_S3_ZONE_NAME}/slots/${old}" \
+              --endpoint-url "$endpoint" --only-show-errors
+            echo "Entfernt: slots/${old}"
+          done <<< "$olds"
           rm -f build/unofuture/*.mp3
 
   notify-finish:
