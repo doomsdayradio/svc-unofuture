@@ -119,12 +119,12 @@ Secret heißt exakt `elevenlabs` und wird im Prozess als
 `ELEVENLABS_API_KEY` bereitgestellt. Jeder Lauf veröffentlicht die fertige MP3
 als GitHub-Artefakt.
 
-Für die spätere S3-Veröffentlichung werden zusätzlich die Repository-Variable
-`CONTENT_S3_BUCKET` und das Secret `AWS_ROLE_ARN` gesetzt, optional mit
-`AWS_REGION`. Dann landet die Datei unter
-`s3://<bucket>/unofuture/unofuture-<datum>.mp3`. Erst nach einem erfolgreichen
-Upload löscht die Action die drei erzeugten Sprachsegmente. Die finale lokale
-Datei bleibt bis zum Ende des Laufs für das GitHub-Artefakt erhalten.
+Der Lauf legt die fertige MP3 danach als Stream-Slot in die Content-Zone
+(Bunny S3, Secrets `CONTENT_S3_*`): `slots/unofuture-<datum>.mp3` zuerst, dann
+`slots/unofuture.m3u`, danach werden ältere Ausgaben entfernt. Die Stream-VM holt
+den Slot per `sync-content.sh` und spielt ihn in der Morning Show um 6:04 Uhr
+(`radioprogramm/programm/plan.yaml`). Erst nach dem Upload löscht der Lauf die
+drei erzeugten Sprachsegmente.
 
 ## Tests
 
