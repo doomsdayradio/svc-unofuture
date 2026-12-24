@@ -30,7 +30,8 @@ class UnoFutureProductionTests(unittest.TestCase):
 
         self.assertEqual(set(segments), {"caller", "answer", "reading"})
         self.assertIn("Uno-Future-Lesung", segments["caller"])
-        self.assertTrue(segments["answer"].startswith("Ja."))
+        self.assertIn("Ja.", segments["answer"])
+        self.assertNotRegex(segments["reading"], r"\d{4}-\d{2}-\d{2}")
         for assignment in payload["assignments"].values():
             self.assertIn(assignment["card"]["label"], segments["reading"])
         self.assertIn("Gesamtschau", segments["reading"])
@@ -97,10 +98,8 @@ class UnoFutureProductionTests(unittest.TestCase):
 
             request = urlopen.call_args.args[0]
             request_body = json.loads(request.data.decode("utf-8"))
-            self.assertEqual(request_body["model_id"], "eleven_v3")
-            self.assertEqual(request_body["language_code"], "de")
+            self.assertEqual(request_body["model_id"], "eleven_v4")
             self.assertEqual(request_body["text"], "[inhales deeply] Die Karten liegen bereit.")
-            self.assertEqual(request_body["voice_settings"], {"stability": 0.45, "similarity_boost": 0.72})
             self.assertEqual(output.read_bytes(), b"audio")
 
 

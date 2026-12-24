@@ -16,7 +16,15 @@ from mix_audio import make_uno_future
 
 DEFAULT_CALLER_VOICE_ID = "EXAVITQu4vr4xnSDxMaL"
 DEFAULT_HOST_VOICE_ID = "pNInz6obpgDQGcFmaJgB"
-ELEVEN_V3_MODEL_ID = "eleven_v3"
+ELEVEN_MODEL_ID = "eleven_v4"
+MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
+          "September", "Oktober", "November", "Dezember"]
+
+
+def spoken_date(iso: str) -> str:
+    year, month, day = (int(part) for part in iso.split("-"))
+    return f"{day}. {MONTHS[month - 1]} {year}"
+
 SEGMENT_FILENAMES = {
     "caller": "anrufen-meldet-sich-und-will-eine-unofuture-lesung.mp3",
     "answer": "lustige-sehr-komische-antwort-die-ein-ja-ist.mp3",
@@ -40,28 +48,30 @@ def build_spoken_segments(payload: dict[str, Any]) -> dict[str, str]:
     assignments = payload["assignments"]
     sections = {section["slot"]: section for section in payload["reading_sections"]}
     caller = (
-        "Hallo Doomsday Radio. Hier ist Robin aus dem Bunker neben der alten "
-        "Autobahnausfahrt. Die Kaffeemaschine macht seit heute prophetische Geräusche. "
-        "Könnt ihr mir bitte eine Uno-Future-Lesung legen?"
+        "[nervously]Hallo Doomsday Radio. Hier ist Robin aus dem Bunker neben der alten "
+        "Autobahnausfahrt. Die Kaffeemaschine macht seit heute [dryly]prophetische Geräusche. "
+        "[hesitantly]Könnt ihr mir bitte eine Uno-Future-Lesung legen?"
     )
     answer = (
-        "Ja. Das Orakel hat kurz den Hörer aufgelegt, sich dann aber von selbst zurückgerufen. "
-        "Das gilt nach Paragraph plus vier eindeutig als Zustimmung. Wir legen die Karten."
+        "[slowly] [mysteriously] Ja. [softly] Das Orakel hat kurz den Hörer aufgelegt, sich dann aber "
+        "von selbst zurückgerufen. [whispering] Das gilt nach Paragraph plus vier eindeutig als "
+        "Zustimmung. [pause] Wir legen die Karten."
     )
 
     reading_parts = [
-        f"Uno Future für {payload['date']}. Robin, diese drei Karten gelten heute dir.",
+        f"[mysteriously] [slowly] Uno Future für den {spoken_date(payload['date'])}. "
+        "Robin, diese drei Karten gelten heute dir.",
     ]
     for slot in ("past", "present", "future"):
         section = sections[slot]
         card_label = assignments[slot]["card"]["label"]
         reading_parts.append(
-            f"{assignments[slot]['slot_label']}: {card_label}. "
-            f"{section['paragraphs'][1]} {section['paragraphs'][4]}"
+            f"[pause] [slowly] {assignments[slot]['slot_label']}: {card_label}. "
+            f"[softly] {section['paragraphs'][1]} [whispering] {section['paragraphs'][4]}"
         )
-    reading_parts.append("Gesamtschau. " + " ".join(sections["summary"]["paragraphs"]))
+    reading_parts.append("[pause] [reverently] Gesamtschau. " + " ".join(sections["summary"]["paragraphs"]))
     reading_parts.append(
-        "Robin, das war deine Uno-Future-Lesung. Sie ist ein Spiel mit Möglichkeiten, "
+        "[pause] [softly] Robin, das war deine Uno-Future-Lesung. Sie ist ein Spiel mit Möglichkeiten, "
         "kein Ersatz für eigene Entscheidungen."
     )
     return {"caller": caller, "answer": answer, "reading": " ".join(reading_parts)}
@@ -86,9 +96,7 @@ def synthesize_speech(text: str, output: Path, voice_id: str, api_key: str) -> P
     request_body = json.dumps(
         {
             "text": text,
-            "model_id": ELEVEN_V3_MODEL_ID,
-            "language_code": "de",
-            "voice_settings": {"stability": 0.45, "similarity_boost": 0.72},
+            "model_id": ELEVEN_MODEL_ID,
         }
     ).encode("utf-8")
     request = urllib.request.Request(
