@@ -4,11 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: Optional production date (YYYY-MM-DD)
+        description: Sendedatum (YYYY-MM-DD), leer = nächste 6:04-Sendung
         required: false
         type: string
   schedule:
-    - cron: "15 4 * * *"
+    # Am Nachmittag für die 6:04-Sendung des nächsten Tages: GitHub startet
+    # geplante Läufe hier oft erst 7 bis 9 Stunden später.
+    - cron: "15 15 * * *"
 
 permissions:
   contents: read
@@ -58,12 +60,13 @@ jobs:
 
       - name: Produce daily programme
         shell: bash
+        env:
+          SENDEDATUM: ${{ inputs.date }}
         run: |
-          args=()
-          if [[ -n "${{ inputs.date }}" ]]; then
-            args+=(--date "${{ inputs.date }}")
-          fi
-          python produce_uno_future.py "${args[@]}"
+          # Ohne Eingabe: Datum der nächsten Sendung. Berlin + 18 h ergibt ab
+          # 6 Uhr den Folgetag, davor den laufenden Tag.
+          day="${SENDEDATUM:-$(TZ=Europe/Berlin date -d '+18 hours' +%F)}"
+          python produce_uno_future.py --date "$day"
 
       - name: Upload programme artifact
         uses: actions/upload-artifact@v4

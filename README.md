@@ -114,7 +114,10 @@ werden. Ein frischer Lauf erzeugt genau drei ElevenLabs-Anfragen.
 
 ## GitHub Action und S3
 
-Die Action `Produce Uno Future` läuft täglich sowie manuell. Das Repository-
+Die Action `Produce Uno Future` läuft täglich sowie manuell. Sie ist für 15:15 UTC
+geplant und erzeugt die Ausgabe der nächsten 6:04-Sendung (ab 6 Uhr Berliner
+Zeit den Folgetag, davor den laufenden Tag), weil GitHub geplante Läufe oft
+Stunden später startet. Das Repository-
 Secret heißt exakt `elevenlabs` und wird im Prozess als
 `ELEVENLABS_API_KEY` bereitgestellt. Jeder Lauf veröffentlicht die fertige MP3
 als GitHub-Artefakt.
